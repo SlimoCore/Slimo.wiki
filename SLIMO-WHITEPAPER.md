@@ -69,5 +69,3 @@ The purpose of Slimo is to merge humor with blockchain innovation, creating a cr
 ## Conclusion
 
 Slimo represents the perfect fusion of meme culture and blockchain technology. With its accessible mining process, vibrant community, and exciting roadmap, Slimo is poised to become a prominent player in the crypto world. Join the slime revolution today!
-
-**[Learn More](#)** | **[Download Wallet](#)** | **[Join Our Community on Telegram](https://t.me/slimocoin)**
